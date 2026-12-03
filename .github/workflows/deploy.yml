@@ -164,13 +164,12 @@ jobs:
           # When discovery finds nothing (the registration lapsed, Aleph's API
           # is down), the production relay's known address is still probed and
           # baked if it answers. Same address as in .env.example.
-          # Last-resort relay, used only when discovery of the production relay
-          # (relay-main-ekb) finds nothing reachable. The previous value
-          # (crazy-pluck-uncle-device.2n6.me) was gone from the channel and its
-          # 2n6 route dead. This one was live and reachable on 2026-11-19; both
-          # its 2n6 and libp2p.direct forms are listed for redundancy. Replace it
-          # if it rotates — the durable fix is relay-main-ekb being up.
-          RELAY_BOOTSTRAP_FALLBACK: /dns4/ocean-skate-resource-route.2n6.me/tcp/443/tls/ws/p2p/12D3KooWLaah6yFW7ohFEZgsDNpH86xtmpztvamgyoLvLMtNyfpR,/ip4/45.11.229.162/tcp/24048/tls/sni/45-11-229-162.k51qzi5uqu5dk62hih7mv5h3db2mntwwg9v3rxnxjzq73ijceevtayzfop9h1i.libp2p.direct/ws/p2p/12D3KooWLaah6yFW7ohFEZgsDNpH86xtmpztvamgyoLvLMtNyfpR
+          # Last-resort relays, used only when Aleph discovery finds nothing
+          # reachable: the two production orbitdb-relays (0.11.2, on two
+          # different nodes) as registered on 2026-12-03. The previous value
+          # (ocean-skate-resource-route.2n6.me) was forgotten on 2026-11-26.
+          # Replace them when they are redeployed; discovery is what keeps up.
+          RELAY_BOOTSTRAP_FALLBACK: /dns4/sister-tuition-fat-mystery.2n6.me/tcp/443/tls/ws/p2p/12D3KooWNPVLyBe1fttovxnPKQLbVSVxMEwykHTK1c7waxSF3s65,/dns4/goat-enjoy-crop-accuse.2n6.me/tcp/443/tls/ws/p2p/12D3KooWGZJm5ck84TCFhFex8RDjPgCVJxZrA4fzu3m12bVo89DR
         run: node scripts/resolve-aleph-bootstrap.mjs
 
       - name: Build
