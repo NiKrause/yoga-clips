@@ -5,8 +5,8 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@le-space/orbitdb-identity-provider-webauthn-did': 0.14.0
-  orbitdb-relay>@orbitdb/core: 4.0.2
+  '@le-space/orbitdb-identity-provider-webauthn-did': 0.16.0
+  orbitdb-relay>@orbitdb/core: 4.0.4
   react: 19.2.6
   react-dom: 19.2.6
   '@ipshipyard/node-datachannel': npm:node-datachannel@0.29.0
@@ -47,8 +47,8 @@ importers:
         specifier: 0.14.2
         version: 0.14.2(@multiformats/multiaddr@13.0.3)(libp2p@3.3.6)
       '@le-space/orbitdb-identity-provider-webauthn-did':
-        specifier: 0.14.0
-        version: 0.14.0(@orbitdb/core@4.0.2)
+        specifier: 0.16.0
+        version: 0.16.0(@orbitdb/core@4.0.4)
       '@le-space/ui':
         specifier: 0.7.0
         version: 0.7.0(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(svelte@5.37.2)(typescript@5.9.2)
@@ -92,8 +92,8 @@ importers:
         specifier: ^13.0.3
         version: 13.0.3
       '@orbitdb/core':
-        specifier: ^4.0.2
-        version: 4.0.2
+        specifier: ^4.0.4
+        version: 4.0.4
       blockstore-level:
         specifier: ^4.0.1
         version: 4.0.1
@@ -908,6 +908,18 @@ packages:
   '@helia/utils@3.0.4':
     resolution: {integrity: sha512-g7xXVwHlaVCPPn4/rl9O/JfbaJizW93+1fvADNVtzKvB7WkmCIg5Rw1NGc5/FlsdEpi6Rudu7IOh7zYp80NY+A==}
 
+  '@hpke/common@1.13.0':
+    resolution: {integrity: sha512-PqaJR89RWJQmt/WOGuBLrcrtXtEMbWu91XIbxDjKDTDgKvqvhlxOzQ9BAf9a0Q+yqqbTtQ0pK6KUyVi2WMehbA==}
+    engines: {node: '>=16.0.0'}
+
+  '@hpke/core@1.10.1':
+    resolution: {integrity: sha512-VZOk0rHC4vPsbW/fIRz7Q2IviSl0+9dRhP9yi/PmkKVKjj4vZDs1ufkN47twBFLZmiw37YFtTqBrxKAI7dlOrg==}
+    engines: {node: '>=16.0.0'}
+
+  '@hpke/hybridkem-x-wing@0.7.1':
+    resolution: {integrity: sha512-8BdZnfIagg8MFuShruSbVuj7/ujg63eNaRx/EE8dJzMg1keh2Vm8BPAigEu5Zzskgu9zv001yHYdV7PK8K0+aA==}
+    engines: {node: '>=16.0.0'}
+
   '@humanfs/core@0.19.1':
     resolution: {integrity: sha512-5DyQ4+1JEUzejeK1JGICcideyfUbGixgS9jNgex5nqkW+cY7WZhxBigmieN5Qnw9ZosSNVC9KQKyb+GUaGyKUA==}
     engines: {node: '>=18.18.0'}
@@ -1064,11 +1076,11 @@ packages:
     peerDependencies:
       '@orbitdb/core': ^4.0.0
 
-  '@le-space/orbitdb-identity-provider-webauthn-did@0.14.0':
-    resolution: {integrity: sha512-UE7/Yl+MNca1EZ1p0j5YTjQwMs/L4FcdQgLK3v2+CqWzs9ictDKBCG7wX2zqd9ZkPG01Ek7LJBM6JXYgo6Qy3Q==}
+  '@le-space/orbitdb-identity-provider-webauthn-did@0.16.0':
+    resolution: {integrity: sha512-0ZX+yH7ySpd+MENtspkaRrWdvWjYLnZZqHcEQ1KeTO8fBOl2NExlNqrf36GsqiFY1CBxcCOBlFjYA9IVCmu9Mg==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
-      '@orbitdb/core': ^4.0.0
+      '@orbitdb/core': ^4.0.2
 
   '@le-space/shared-types@0.7.0':
     resolution: {integrity: sha512-b84OYM7DNlQu60/u2jaiohqGTww1B8GqplUIrZCMqDAg2dF8KZGXfEcUcRl75IqUko5RBT5rebhgBIUJb2ufQg==}
@@ -1330,8 +1342,8 @@ packages:
     resolution: {integrity: sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q==}
     engines: {node: '>=8.0.0'}
 
-  '@orbitdb/core@4.0.2':
-    resolution: {integrity: sha512-pR6/YIV+LgeI9TCW7Kf6bvQyZjsya0M/0FqiCfaYQrKG6mla0C1IFRkOTx8zFr0ZszP92uaOYg6NrhLLZau6/g==}
+  '@orbitdb/core@4.0.4':
+    resolution: {integrity: sha512-VBaCe2VHQ0qniCzEd6PiHSy74eYWenLvVtvaQMejEnctPLPWUN3Y9mozQ9N2XGXf8o6a0w6/Ud6S/7ydJS5umA==}
     engines: {node: '>=22.0.0'}
 
   '@orbitdb/identity-provider-did@1.0.2':
@@ -3687,6 +3699,10 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
+  mlkem@2.7.2:
+    resolution: {integrity: sha512-oXYAlmmosZ2bfe75Hb8zr3Egr3KDH5i0dq3Tlx8bqGwvh4BpGxN1GUFc3zmpl/X+vk4QOh89xmpHbhFrQ+nI3g==}
+    engines: {node: '>=16.0.0'}
+
   module-error@1.0.2:
     resolution: {integrity: sha512-0yuvsqSCv8LbaOKhnsQ/T5JhyFlCYLPXK3U2sgV10zoKQwzs/MyfuQUOZQ1V/6OCOJsK/TRgNVrPuPDqtdMFtA==}
     engines: {node: '>=10'}
@@ -5898,6 +5914,17 @@ snapshots:
       progress-events: 1.1.0
       race-signal: 2.0.0
 
+  '@hpke/common@1.13.0': {}
+
+  '@hpke/core@1.10.1':
+    dependencies:
+      '@hpke/common': 1.13.0
+
+  '@hpke/hybridkem-x-wing@0.7.1':
+    dependencies:
+      '@hpke/common': 1.13.0
+      mlkem: 2.7.2
+
   '@humanfs/core@0.19.1': {}
 
   '@humanfs/node@0.16.6':
@@ -6156,21 +6183,23 @@ snapshots:
       uint8arraylist: 3.0.2
       uint8arrays: 6.1.1
 
-  '@le-space/orbitdb-access-controller-decontact@0.1.0(@orbitdb/core@4.0.2)':
+  '@le-space/orbitdb-access-controller-decontact@0.1.0(@orbitdb/core@4.0.4)':
     dependencies:
       '@ipld/dag-cbor': 9.2.7
       '@libp2p/crypto': 5.2.1
-      '@orbitdb/core': 4.0.2
+      '@orbitdb/core': 4.0.4
       multiformats: 14.0.8
 
-  '@le-space/orbitdb-identity-provider-webauthn-did@0.14.0(@orbitdb/core@4.0.2)':
+  '@le-space/orbitdb-identity-provider-webauthn-did@0.16.0(@orbitdb/core@4.0.4)':
     dependencies:
+      '@hpke/core': 1.10.1
+      '@hpke/hybridkem-x-wing': 0.7.1
       '@ipld/dag-cbor': 10.0.1
       '@ipld/dag-ucan': 3.4.5
       '@le-space/ucanto-principal': 9.1.2
       '@libp2p/crypto': 5.1.22
       '@libp2p/logger': 6.2.11
-      '@orbitdb/core': 4.0.2
+      '@orbitdb/core': 4.0.4
       '@simplewebauthn/browser': 13.3.0
       cbor-web: 9.0.2
       iso-base: '@le-space/iso-base@4.3.0'
@@ -6178,7 +6207,7 @@ snapshots:
       iso-passkeys: '@le-space/iso-passkeys@0.3.1'
       iso-web: 3.1.2
       iso-webauthn-varsig: '@le-space/iso-webauthn-varsig@0.3.0'
-      multiformats: 14.0.5
+      multiformats: 14.0.8
 
   '@le-space/shared-types@0.7.0': {}
 
@@ -6932,15 +6961,14 @@ snapshots:
 
   '@opentelemetry/api@1.9.1': {}
 
-  '@orbitdb/core@4.0.2':
+  '@orbitdb/core@4.0.4':
     dependencies:
-      '@ipld/dag-cbor': 9.2.7
+      '@ipld/dag-cbor': 10.0.1
       '@libp2p/crypto': 5.2.1
       any-signal: 4.2.0
-      it-pipe: 3.0.1
       level: 10.0.0
       lru: 3.1.0
-      multiformats: 13.4.2
+      multiformats: 14.0.8
       p-queue: 10.0.0
       timeout-abort-controller: 3.0.0
       uint8arrays: 6.1.1
@@ -9787,6 +9815,8 @@ snapshots:
 
   mkdirp@3.0.1: {}
 
+  mlkem@2.7.2: {}
+
   module-error@1.0.2: {}
 
   mortice@3.3.1:
@@ -9971,8 +10001,8 @@ snapshots:
       '@ipld/dag-cbor': 10.0.1
       '@ipld/dag-json': 11.0.0
       '@ipshipyard/libp2p-auto-tls': 2.0.2
-      '@le-space/orbitdb-access-controller-decontact': 0.1.0(@orbitdb/core@4.0.2)
-      '@le-space/orbitdb-identity-provider-webauthn-did': 0.14.0(@orbitdb/core@4.0.2)
+      '@le-space/orbitdb-access-controller-decontact': 0.1.0(@orbitdb/core@4.0.4)
+      '@le-space/orbitdb-identity-provider-webauthn-did': 0.16.0(@orbitdb/core@4.0.4)
       '@libp2p/autonat': 3.0.24
       '@libp2p/bootstrap': 12.0.27
       '@libp2p/circuit-relay-v2': 4.2.9
@@ -9994,7 +10024,7 @@ snapshots:
       '@libp2p/websockets': 10.1.17
       '@multiformats/multiaddr': 13.0.3
       '@multiformats/multiaddr-matcher': 1.8.0
-      '@orbitdb/core': 4.0.2
+      '@orbitdb/core': 4.0.4
       '@orbitdb/identity-provider-did': 1.0.2
       blockstore-level: 4.0.1
       datastore-level: 13.0.1
