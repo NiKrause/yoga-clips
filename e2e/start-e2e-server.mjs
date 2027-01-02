@@ -148,6 +148,10 @@ function startRelay() {
 		env: {
 			...process.env,
 			NODE_ENV: 'development',
+			// From 0.12.8 on a relay refuses new data once the disk is 90 % full,
+			// which a developer's laptop often is. The test relay starts empty and
+			// holds a few playlists, so the limit is off here.
+			RELAY_STORAGE_HIGH_WATER_PERCENT: process.env.RELAY_STORAGE_HIGH_WATER_PERCENT || '0',
 			RELAY_TCP_PORT: relayPorts.tcp,
 			RELAY_WS_PORT: relayPorts.ws,
 			RELAY_WEBRTC_PORT: relayPorts.webrtc,
