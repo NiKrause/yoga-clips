@@ -165,11 +165,10 @@ jobs:
           # is down), the production relay's known address is still probed and
           # baked if it answers. Same address as in .env.example.
           # Last-resort relays, used only when Aleph discovery finds nothing
-          # reachable: the two production orbitdb-relays (0.11.2, on two
-          # different nodes) as registered on 2026-12-03. The previous value
-          # (ocean-skate-resource-route.2n6.me) was forgotten on 2026-11-26.
+          # reachable: the two production orbitdb-relays as of 2027-01-02. The
+          # previous two were retired in December.
           # Replace them when they are redeployed; discovery is what keeps up.
-          RELAY_BOOTSTRAP_FALLBACK: /dns4/sister-tuition-fat-mystery.2n6.me/tcp/443/tls/ws/p2p/12D3KooWNPVLyBe1fttovxnPKQLbVSVxMEwykHTK1c7waxSF3s65,/dns4/goat-enjoy-crop-accuse.2n6.me/tcp/443/tls/ws/p2p/12D3KooWGZJm5ck84TCFhFex8RDjPgCVJxZrA4fzu3m12bVo89DR
+          RELAY_BOOTSTRAP_FALLBACK: /dns4/silly-capital-grain-deer.2n6.me/tcp/443/tls/ws/p2p/12D3KooWCmCj9cMVBN832o2LbDFF9suLin9wFkWhp257qJqGnoEa,/dns4/together-minimum-deer-expire.2n6.me/tcp/443/tls/ws/p2p/12D3KooW9qH7LqHBVMQKcPdjDeeKXHhCtebXWBAdX9y463WrN5gX
         run: node scripts/resolve-aleph-bootstrap.mjs
 
       - name: Build
